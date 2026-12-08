@@ -5,6 +5,7 @@ I build and deploy on AWS and I keep teams organised.
 
 ## What I work with
 **Cloud & DevOps:** AWS · Microsoft Azure · Terraform · Kubernetes · Docker · GitHub Actions
+
 **Admin & support: ** Google Workspace · Microsoft Office · Customer support tools 
 
 ## Projects
