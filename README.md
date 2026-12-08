@@ -1,12 +1,12 @@
 # Hi, I'm Ewereoke Emmanuel Onyedikachi
 
-Cloud & DevOps engineer and administrative/virtual assistant based in Nigeria.
+Cloud & DevOps Engineer, IT Support Specialist and Virtual Assistant based in Nigeria.
 I build and deploy on AWS and I keep teams organised.
 
 ## What I work with
 **Cloud & DevOps:** AWS · Microsoft Azure · Terraform · Kubernetes · Docker · GitHub Actions
 
-**Admin & support: ** Google Workspace · Microsoft Office · Customer support tools 
+**Admin & IT support:**  Google Workspace · Microsoft Office · Customer support tools 
 
 ## Projects
 - **Two-tier high-availability AWS deployment** 
@@ -18,6 +18,8 @@ I build and deploy on AWS and I keep teams organised.
 BSc Applied Microbiology & Brewing (Nnamdi Azikiwe University, 2023)
 · Diploma in Office Administration (CT Computer Institute, 2017)
 · Cloud & DevOps Engineering certification (Digital Witch, 2026)
+· In-Demand IT Skills Training (Digital Witch, 2026)
+
 
 ## Contact
 📧 Eewereoke@gmail.com
